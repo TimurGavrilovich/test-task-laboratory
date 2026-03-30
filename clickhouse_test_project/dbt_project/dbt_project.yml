@@ -1,0 +1,11 @@
+name: 'my_dbt_project'
+version: '1.0'
+config-version: 2
+
+profile: 'clickhouse_profile'
+
+model-paths: ["models"]
+
+models:
+  my_dbt_project:
+    +materialized: view
